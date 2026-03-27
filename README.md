@@ -66,8 +66,6 @@ scanner.exe
 ```sh
 cd Lab2
 gcc -o chat main.c -lws2_32    # Windows
-# или
-gcc -o chat main.c              # Linux
 
 # Запуск
 ./chat
